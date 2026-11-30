@@ -8,7 +8,7 @@ import Contact from "@/components/contact";
 const roles = ["Informatics Graduate", "Web Developer", "Graphic Designer"];
 
 const stats = [
-  { value: "1+", label: "Projects" },
+  { value: "2", label: "Projects" },
   { value: "4", label: "Certificates" },
   { value: "1", label: "Articles" },
 ];

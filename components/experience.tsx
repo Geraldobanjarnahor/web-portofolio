@@ -21,10 +21,10 @@ const designs = [
 ];
 
 const certificates = [
-  { alt: "Sertifikat 1", image: "/25-bnsp.jpg" },
-  { alt: "Sertifikat 2", image: "/25-excel-time.jpg" },
-  { alt: "Sertifikat 3", image: "/24-design-time.jpg" },
-  { alt: "Sertifikat 4", image: "/23-pemrograman-time.jpeg" },
+  { alt: "Sertifikat 1", image: "/sertf/25-bnsp.jpg" },
+  { alt: "Sertifikat 2", image: "/sertf/25-excel-time.jpg" },
+  { alt: "Sertifikat 3", image: "/sertf/24-design-time.jpg" },
+  { alt: "Sertifikat 4", image: "/sertf/23-pemrograman-time.jpeg" },
 ];
 
 const work = [
@@ -39,11 +39,11 @@ const work = [
       "Berkoordinasi dengan tim untuk memastikan kelancaran operasional acara dari persiapan hingga selesai.",
     ],
     photos: [
-      "/work/kf-6.jpeg",
-      "/work/kf-2.jpeg",
-      "/work/kf-3.jpeg",
-      "/work/kf-4.jpeg",
-      "/work/kf-5.jpeg",
+      "/work/kfest/1.jpeg",
+      "/work/kfest/2.jpeg",
+      "/work/kfest/3.jpeg",
+      "/work/kfest/4.jpeg",
+      "/work/kfest/5.jpeg",
     ] as string[],
   },
   {
@@ -56,11 +56,11 @@ const work = [
       "Berkomunikasi dengan peserta dan pihak terkait untuk menangani kebutuhan operasional di lapangan secara cepat dan efisien.",
     ],
     photos: [
-      "/work/kpj-1.jpeg",
-      "/work/kpj-2.jpeg",
-      "/work/kpj-3.jpeg",
-      "/work/kpj-4.jpeg",
-      "/work/kpj-5.jpeg",
+      "/work/kpjcare/1.jpeg",
+      "/work/kpjcare/2.jpeg",
+      "/work/kpjcare/3.jpeg",
+      "/work/kpjcare/4.jpeg",
+      "/work/kpjcare/5.jpeg",
     ] as string[],
   }
 ];

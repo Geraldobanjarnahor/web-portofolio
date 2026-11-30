@@ -50,10 +50,9 @@ export default function Contact() {
               pesan, saya akan membalas secepatnya.
             </p>
             <a
-              href={`mailto:${email}`}
               className="mt-8 inline-flex items-center gap-3 rounded-full bg-red-600 px-6 py-3 font-semibold transition-colors hover:bg-red-500"
             >
-              {email} <FaArrowRight />
+              {email}
             </a>
           </div>
 
